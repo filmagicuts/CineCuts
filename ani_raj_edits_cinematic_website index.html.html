@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AniRaj Edits | Cinematic Video Editing</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--gold:#d4af37;--bg:#0b0b0b;--card:#121212;}
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+    body{background:var(--bg);color:#fff;overflow-x:hidden;}
+    header{position:fixed;top:0;width:100%;display:flex;justify-content:space-between;align-items:center;padding:15px 60px;background:rgba(0,0,0,0.85);backdrop-filter:blur(8px);z-index:1000;}
+    header h1{color:var(--gold);font-weight:700;letter-spacing:1px;}
+    nav a{margin:0 15px;color:#fff;text-decoration:none;font-size:14px;position:relative;}
+    nav a::after{content:"";position:absolute;width:0;height:2px;background:var(--gold);left:0;bottom:-5px;transition:.3s;}
+    nav a:hover::after{width:100%;}
+
+    section{padding:100px 60px;}
+
+    /* HERO */
+    .hero{height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;flex-direction:column;position:relative;}
+    .hero video{position:absolute;width:100%;height:100%;object-fit:cover;z-index:-1;opacity:.35;}
+    .hero h2{font-size:48px;font-weight:700;margin-bottom:15px;}
+    .hero span{color:var(--gold);}
+    .hero p{color:#bbb;margin-bottom:25px;}
+    .btn{padding:12px 30px;margin:10px;border:none;background:var(--gold);color:#000;font-weight:600;cursor:pointer;border-radius:30px;transition:.3s;}
+    .btn:hover{background:#fff;transform:scale(1.05);}
+
+    /* GRID */
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px;margin-top:40px;}
+    .card{background:var(--card);padding:25px;border-radius:15px;transition:.4s;border:1px solid transparent;}
+    .card:hover{transform:translateY(-10px);border-color:var(--gold);box-shadow:0 0 20px rgba(212,175,55,.2);}
+
+    /* PORTFOLIO */
+    .portfolio iframe{width:100%;height:220px;border-radius:10px;border:none;}
+
+    /* TESTIMONIALS */
+    .testimonial{font-size:14px;color:#ccc;}
+
+    /* PRICING */
+    .pricing .card{text-align:center;border:1px solid var(--gold);}
+    .price{font-size:28px;color:var(--gold);margin:10px 0;}
+
+    /* CONTACT */
+    form input,form textarea{width:100%;padding:12px;margin:10px 0;background:#111;border:none;color:#fff;border-radius:8px;}
+
+    /* FOOTER */
+    footer{text-align:center;padding:25px;background:#000;font-size:14px;}
+
+    /* WHATSAPP */
+    .whatsapp{position:fixed;bottom:20px;right:20px;background:#25d366;color:#fff;padding:15px 18px;border-radius:50%;font-size:18px;text-decoration:none;box-shadow:0 0 10px #25d366;}
+
+    /* ANIMATIONS */
+    .fade{opacity:0;transform:translateY(30px);transition:.8s;}
+    .fade.show{opacity:1;transform:translateY(0);}
+
+    @media(max-width:768px){
+      header{padding:15px 20px;}
+      section{padding:80px 20px;}
+      .hero h2{font-size:28px;}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>AniRaj Edits</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <video autoplay muted loop>
+    <source src="https://www.w3schools.com/howto/rain.mp4" type="video/mp4">
+  </video>
+  <h2>AniRaj Edits – <span>Cinematic Stories</span></h2>
+  <p>Wedding Films | Reels | Ads | Creative Editing</p>
+  <div>
+    <button class="btn" onclick="scrollToSection('portfolio')">View Portfolio</button>
+    <button class="btn" onclick="window.open('https://wa.me/918179819174')">WhatsApp</button>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <h2>Services</h2>
+  <div class="grid">
+    <div class="card fade">Wedding Cinematic Editing</div>
+    <div class="card fade">Trailer & Teaser Cuts</div>
+    <div class="card fade">Folk Song Editing</div>
+    <div class="card fade">Fast Reels Editing</div>
+    <div class="card fade">Real Estate Ads</div>
+    <div class="card fade">SaaS Animations</div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio" class="portfolio">
+  <h2>Portfolio</h2>
+  <div class="grid">
+    <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ"></iframe>
+    <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ"></iframe>
+    <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ"></iframe>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section>
+  <h2>Client Reviews</h2>
+  <div class="grid">
+    <div class="card testimonial">"Amazing cinematic output! Highly recommended."</div>
+    <div class="card testimonial">"Fast delivery and premium quality edits."</div>
+    <div class="card testimonial">"Best editor for reels and wedding videos."</div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" class="pricing">
+  <h2>Pricing</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Basic</h3>
+      <div class="price">₹999</div>
+      <p>Simple Editing<br>2 Days Delivery</p>
+    </div>
+    <div class="card">
+      <h3>Standard</h3>
+      <div class="price">₹2499</div>
+      <p>Color Grading<br>Sound Design</p>
+    </div>
+    <div class="card">
+      <h3>Premium</h3>
+      <div class="price">₹4999</div>
+      <p>Full Cinematic Edit<br>Priority Delivery</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact</h2>
+  <form>
+    <input type="text" placeholder="Name" required>
+    <input type="email" placeholder="Email" required>
+    <input type="text" placeholder="Project Type">
+    <input type="text" placeholder="Budget">
+    <textarea placeholder="Message"></textarea>
+    <button class="btn">Send</button>
+  </form>
+</section>
+
+<footer>
+  © 2026 AniRaj Edits | Crafting Cinematic Stories with Precision
+</footer>
+
+<a class="whatsapp" href="https://wa.me/918179819174">WA</a>
+
+<script>
+  function scrollToSection(id){
+    document.getElementById(id).scrollIntoView({behavior:'smooth'});
+  }
+
+  const fades=document.querySelectorAll('.fade');
+  window.addEventListener('scroll',()=>{
+    fades.forEach(el=>{
+      const top=el.getBoundingClientRect().top;
+      if(top<window.innerHeight-50){el.classList.add('show');}
+    });
+  });
+</script>
+
+</body>
+</html>
